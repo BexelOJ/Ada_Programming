@@ -1,0 +1,28 @@
+
+project Data_Structures is
+
+   for Languages use ("Ada");
+
+   for Source_Dirs use
+     ("01_Fundamentals",
+      "02_Linear",
+      "03_Associative",
+      "04_Trees",
+      "05_Graphs",
+      "06_Advanced",
+      "07_Concurrent",
+      "08_Ada_Containers");
+
+   for Object_Dir use "obj";
+
+   for Exec_Dir use "bin";
+
+   for Main use
+     ("ada_20261128_ds_array_01.adb");
+
+   package Compiler is
+      for Default_Switches ("Ada") use
+        ("-gnat2022", "-gnatwa");
+   end Compiler;
+
+end Data_Structures;
